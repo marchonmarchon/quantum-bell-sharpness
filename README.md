@@ -1,6 +1,7 @@
 # Quantum Sharpness of the Bell Locality Setting Bound
 
-**Research contributor:** March Delfin, Jaiden Li
+**Research contributors:** March Delfin, Jaiden Li
+
 **Method:** AI-assisted mathematical research and Lean formalization
 
 This repository documents an independently developed formal proof that the Bell locality setting bound
